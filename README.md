@@ -44,7 +44,7 @@ Technology Stack:
 
 ⸻
 
-3. China Car Dealership
+2. China Car Dealership
 Automotive Dealership Website & Virtual Showroom
 A dedicated website for a car dealership specializing in vehicles imported from China. The platform is designed to showcase available cars, provide detailed vehicle information, and give customers a more interactive showroom experience.
 Key Features:
@@ -63,7 +63,7 @@ Technology Stack:
 
 ⸻
 
-4. Food Menu
+3. Food Menu
 Smart Restaurant Menu & Service Management System
 A digital restaurant platform that allows customers to interact with restaurant services directly from their smartphones without needing to call a waiter manually.
 Key Features:
@@ -84,7 +84,7 @@ Technology Stack:
 
 ⸻
 
-5. Book Ecosystem
+4. Book Ecosystem
 Multilingual Online Bookstore & Book Discovery Platform
 A planned digital ecosystem designed to connect readers, libraries, and bookstores. The platform aims to help users discover books, find their availability in partner bookstores, and access the service in multiple languages.
 Planned Features:
