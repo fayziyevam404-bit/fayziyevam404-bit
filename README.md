@@ -115,8 +115,11 @@ Planned Technology Stack:
 🌍 Languages
 
 Language Proficiency
+
 🇺🇿 Uzbek Native
+
 🇬🇧 English Pre-Intermediate (Continuously improving)
+
 🇷🇺 Russian Beginner (Basic everyday communication)
 
 📫 Connect with Me
