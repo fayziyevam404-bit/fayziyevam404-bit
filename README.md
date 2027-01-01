@@ -111,3 +111,10 @@ Planned Technology Stack:
 • Layered architecture and maintainable code.
 • Business process automation.
 • Developing scalable and reliable applications.
+
+🌍 Tillar
+• O‘zbek tili — Ona tili
+• Ingliz tili — Pre-Intermediate (O‘rganishni davom ettiryapman)
+• Rus tili — Beginner (Kundalik hayotda oddiy muloqot qila olaman)
+📫 Men bilan bog‘lanish
+• GitHub: fayziyevam404-bit (https://github.com/fayziyevam404-bit)
