@@ -125,4 +125,5 @@ Language Proficiency
 📫 Connect with Me
 
 • GitHub: fayziyevam404-bit (https://github.com/fayziyevam404-bit)
+
 • Email: fayziyevam404@gmail.com
