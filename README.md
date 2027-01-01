@@ -113,11 +113,9 @@ Planned Technology Stack:
 • Developing scalable and reliable applications.
 
 🌍 Languages
-
-• Uzbek — Native
-• English — Pre-Intermediate (Continuously improving)
-• Russian — Beginner (Basic everyday communication)
-
+Language Proficiency
+🇺🇿 Uzbek Native
+🇬🇧 English Pre-Intermediate (Continuously improving)
+🇷🇺 Russian Beginner (Basic everyday communication)
 📫 Connect with Me
-
-• GitHub: fayziyevam404-bit (https://github.com/fayziyevam404-bit)
+GitHub: fayziyevam404-bit (https://github.com/fayziyevam404-bit)
