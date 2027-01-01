@@ -112,14 +112,12 @@ Planned Technology Stack:
 • Business process automation.
 • Developing scalable and reliable applications.
 
-🌍 Tillar
+🌍 Languages
 
-• O‘zbek tili — Ona tili
+• Uzbek — Native
+• English — Pre-Intermediate (Continuously improving)
+• Russian — Beginner (Basic everyday communication)
 
-• Ingliz tili — Pre-Intermediate (O‘rganishni davom ettiryapman)
-
-• Rus tili — Beginner (Kundalik hayotda oddiy muloqot qila olaman)
-
-📫 Men bilan bog‘lanish
+📫 Connect with Me
 
 • GitHub: fayziyevam404-bit (https://github.com/fayziyevam404-bit)
